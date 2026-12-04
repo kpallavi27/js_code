@@ -11,3 +11,4 @@ console.log(total1);
 // const nums = [1, 2, 3, 4, 5, 6, 7];
 // const total = map((nums) => nums * 2);
 // console.log(total);
+
