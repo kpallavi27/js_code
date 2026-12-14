@@ -2,7 +2,6 @@
 // Outside code cannot read or overwrite them directly.
 
 const appName = "Focus Session Tracker"; // Global scope (accessible everywhere)
-
 function showAppBanner() {
   const bannerMessage = `Welcome to ${appName}!`; // Function scope (private to this function)
   console.log(bannerMessage);
@@ -10,7 +9,6 @@ function showAppBanner() {
 
 showAppBanner();
 // console.log(bannerMessage); // ❌ ReferenceError: bannerMessage is not defined outside
-
 // A closure happens when an inner function remembers variables from its
 // outer function EVEN AFTER the outer function has finished running.
 
